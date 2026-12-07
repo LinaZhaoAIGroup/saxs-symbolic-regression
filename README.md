@@ -41,8 +41,8 @@ To download the data:
 3. Rename the original 500 q columns and retain every fifth q point over `0.039–0.30 Å⁻¹`.
 4. Convert the resulting table to long format.
 5. Train the original gplearn symbolic-regression model using 100 runs.
-6. Validate the frozen Best-1 formula against the three SASBDB categories.
-7. Evaluate the supplied Best-1 and Best-2 formulas on simulated curves.
+6. Evaluate the supplied Best-1 and Best-2 formulas on simulated curves.
+7. Validate the frozen Best-1 formula against the three SASBDB categories.
 8. Generate prediction tables, metrics, residual tables, quality-control logs, and figures.
 
 The supplied scientific formula, filtering rules, q range, sampling counts, random seed, and validation normalization are retained in the reorganized workflow.
