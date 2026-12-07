@@ -15,8 +15,8 @@ STAGES = {
     "q_downsample": REPO_ROOT / "preprocessing" / "02_q_downsampling.py",
     "long_format": REPO_ROOT / "preprocessing" / "03_long_format.py",
     "symbolic_regression": REPO_ROOT / "symbolic_regression" / "01_model_training.py",
-    "validation": REPO_ROOT / "validation" / "01_sasbdb_validation.py",
-    "simulated_validation": REPO_ROOT / "validation" / "02_simulated_data_validation.py",
+    "simulated_validation": REPO_ROOT / "validation" / "01_simulated_data_validation.py",
+    "sasbdb_test": REPO_ROOT / "validation" / "02_sasbdb_test.py",
 }
 
 PREPROCESSING_STAGES = ["cluster", "sample", "q_downsample", "long_format"]
@@ -44,7 +44,8 @@ def main():
         for stage in PREPROCESSING_STAGES:
             run_stage(stage)
         run_stage("symbolic_regression")
-        run_stage("validation")
+        run_stage("simulated_validation")
+        run_stage("sasbdb_test")
     else:
         run_stage(args.stage)
 

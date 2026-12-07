@@ -54,7 +54,7 @@ config/                 Central paths and analysis parameters
 data/                   Zenodo-downloaded input data; ignored by Git
 preprocessing/          Clustering, representative sampling, q reduction, reshaping
 symbolic_regression/    gplearn model training
-validation/             SASBDB validation and simulated-formula evaluation
+validation/             Simulated-data validation followed by SASBDB testing
 results/                Generated tables, formulas, logs, and figures
 original_code/          Untouched copies of the supplied scripts
 tests/                  Lightweight integrity tests
@@ -76,11 +76,12 @@ Run commands from the repository root after downloading and extracting the Zenod
 ```bash
 python run_pipeline.py preprocess
 python run_pipeline.py symbolic_regression
-python run_pipeline.py validation
+python run_pipeline.py simulated_validation
+python run_pipeline.py sasbdb_test
 python run_pipeline.py simulated_validation
 ```
 
-The complete workflow can be run with:
+The complete workflow runs simulated-data validation first and the SASBDB experimental-data test second:
 
 ```bash
 python run_pipeline.py all

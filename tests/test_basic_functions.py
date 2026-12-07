@@ -19,4 +19,5 @@ def test_q_range_is_valid():
 def test_pipeline_scripts_exist():
     root = Path(__file__).resolve().parents[1]
     assert (root / "run_pipeline.py").exists()
-    assert (root / "validation" / "01_sasbdb_validation.py").exists()
+    assert (root / "validation" / "01_simulated_data_validation.py").exists()
+    assert (root / "validation" / "02_sasbdb_test.py").exists()
