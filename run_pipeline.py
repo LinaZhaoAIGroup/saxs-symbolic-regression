@@ -16,6 +16,7 @@ STAGES = {
     "long_format": REPO_ROOT / "preprocessing" / "03_long_format.py",
     "symbolic_regression": REPO_ROOT / "symbolic_regression" / "01_model_training.py",
     "validation": REPO_ROOT / "validation" / "01_sasbdb_validation.py",
+    "simulated_validation": REPO_ROOT / "validation" / "02_simulated_data_validation.py",
 }
 
 PREPROCESSING_STAGES = ["cluster", "sample", "q_downsample", "long_format"]

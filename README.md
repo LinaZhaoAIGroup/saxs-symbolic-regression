@@ -17,7 +17,7 @@ SAXS-Symbolic-Regression/
 └── data/
     ├── simulated_data.csv
     ├── SASBDB_data/
-    │   ├── globular_30.csv
+    │   ├── globular_40.csv
     │   ├── high_confidence_complex_assemblie_100.csv
     │   ├── high_confidence_disordered_flexible_100.csv
     │   └── curves/
@@ -42,7 +42,8 @@ To download the data:
 4. Convert the resulting table to long format.
 5. Train the original gplearn symbolic-regression model using 100 runs.
 6. Validate the frozen Best-1 formula against the three SASBDB categories.
-7. Generate prediction tables, metrics, residual tables, quality-control logs, and figures.
+7. Evaluate the supplied Best-1 and Best-2 formulas on simulated curves.
+8. Generate prediction tables, metrics, residual tables, quality-control logs, and figures.
 
 The supplied scientific formula, filtering rules, q range, sampling counts, random seed, and validation normalization are retained in the reorganized workflow.
 
@@ -53,7 +54,7 @@ config/                 Central paths and analysis parameters
 data/                   Zenodo-downloaded input data; ignored by Git
 preprocessing/          Clustering, representative sampling, q reduction, reshaping
 symbolic_regression/    gplearn model training
-validation/             Frozen Best-1 SASBDB validation and residual analysis
+validation/             SASBDB validation and simulated-formula evaluation
 results/                Generated tables, formulas, logs, and figures
 original_code/          Untouched copies of the supplied scripts
 tests/                  Lightweight integrity tests
@@ -76,6 +77,7 @@ Run commands from the repository root after downloading and extracting the Zenod
 python run_pipeline.py preprocess
 python run_pipeline.py symbolic_regression
 python run_pipeline.py validation
+python run_pipeline.py simulated_validation
 ```
 
 The complete workflow can be run with:
@@ -93,6 +95,7 @@ All generated files are written below `results/`:
 - `results/preprocessing/`: clustered data, representative samples, q-reduced data, long-format data, metrics, and clustering figures.
 - `results/symbolic_regression/`: formulas, training logs, scatter plots, and the 100-run result table.
 - `results/validation/`: category-level predictions, performance metrics, residuals, figures, and quality-control summaries.
+- `results/validation/simulated_formula_plots/`: simulated-data formula metrics and distributions.
 
 ## Citation
 

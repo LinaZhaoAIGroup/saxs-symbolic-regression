@@ -1183,7 +1183,7 @@ def main():
         f"Normalization: {NORMALIZATION}",
         f"q range: {Q_MIN} to {Q_MAX} Å^-1",
         "Category mapping:",
-        "Globular Proteins = globular_30.csv",
+        "Globular Proteins = globular_40.csv",
         "Disordered/Flexible Proteins = "
         "high_confidence_disordered_flexible_100.csv",
         "Complex Assemblies = "

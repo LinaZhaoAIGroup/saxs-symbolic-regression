@@ -9,6 +9,7 @@ RESULTS_DIR = REPO_ROOT / "results"
 PREPROCESSING_RESULTS_DIR = RESULTS_DIR / "preprocessing"
 SYMBOLIC_REGRESSION_RESULTS_DIR = RESULTS_DIR / "symbolic_regression"
 VALIDATION_RESULTS_DIR = RESULTS_DIR / "validation"
+SIMULATED_VALIDATION_RESULTS_DIR = VALIDATION_RESULTS_DIR / "simulated_formula_plots"
 
 SIMULATED_DATA = DATA_DIR / "simulated_data.csv"
 CLUSTERED_DATA = PREPROCESSING_RESULTS_DIR / "cluster=4_protein_clustered_data.csv"
@@ -19,7 +20,7 @@ LONG_DATA = PREPROCESSING_RESULTS_DIR / "mixed_sample_long_format.csv"
 METADATA_DIR = DATA_DIR / "SASBDB_data"
 CURVE_DIR = METADATA_DIR / "curves"
 CATEGORY_FILES = {
-    "globular": "globular_30.csv",
+    "globular": "globular_40.csv",
     "complex_assemblies": "high_confidence_complex_assemblie_100.csv",
     "disordered_flexible": "high_confidence_disordered_flexible_100.csv",
 }
