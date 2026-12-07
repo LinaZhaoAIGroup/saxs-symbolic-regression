@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+.env
+.DS_Store
+*.log
+results/*
+!results/README.md
+!results/preprocessing/
+!results/symbolic_regression/
+!results/validation/
+*.tmp
+*.swp
+Thumbs.db
+
+# Data are distributed separately through Zenodo.
+data/*
+!data/README.md
+data.rar

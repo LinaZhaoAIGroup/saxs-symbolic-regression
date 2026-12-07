@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "Machine Learning Assisted Symbolic Regression for SAXS Data Fitting"
+message: "Please cite this repository and the associated manuscript when using the code."
+type: software
+authors:
+  - family-names: "TODO"
+    given-names: "TODO"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+version: 0.1.0
+date-released: 2026-12-07
+repository-code: "https://github.com/REPLACE_WITH_OWNER/REPLACE_WITH_REPOSITORY"
+license: MIT
+doi: "TODO-add-Zenodo-DOI-after-release"
