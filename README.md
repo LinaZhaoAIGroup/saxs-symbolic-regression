@@ -10,13 +10,17 @@ Download the data archive from Zenodo:
 
 [https://doi.org/10.5281/zenodo.24921410](https://doi.org/10.5281/zenodo.24921410)
 
-After downloading the Zenodo archive, extract its contents so that the repository contains the following layout:
+The Zenodo record contains the input data and the intermediate tables used by the workflow. After downloading the archive, extract its contents so that the repository contains the following layout:
 
 ```text
 SAXS-Symbolic-Regression/
 └── data/
     ├── simulated_data.csv
     ├── validation_data.csv
+    ├── cluster=4_protein_clustered_data.csv
+    ├── representative_mixed_sample.csv
+    ├── representative_mixed_sample_Q100.csv
+    ├── mixed_sample_long_format.csv
     ├── SASBDB_data/
     │   ├── globular_40.csv
     │   ├── high_confidence_complex_assemblie_100.csv
@@ -34,6 +38,23 @@ To download the data:
 2. Select the published record for this dataset.
 3. Download the archive from the **Files** section.
 4. Extract the archive into the repository root and confirm that `data/simulated_data.csv`, `data/validation_data.csv`, and `data/SASBDB_data/curves/` exist.
+
+### Dataset contents
+
+| Path | Description |
+| --- | --- |
+| `simulated_data.csv` | Simulated SAXS curves with `mw`, `dmax`, `Rg`, and 500 intensity columns; used as input to the four-cluster preprocessing step. |
+| `validation_data.csv` | Simulated SAXS curves used to evaluate the supplied Best-1 and Best-2 formulas. |
+| `cluster=4_protein_clustered_data.csv` | Four-cluster KMeans output with the cluster label added to each record. |
+| `representative_mixed_sample.csv` | Representative sample selected from the four clusters. |
+| `representative_mixed_sample_Q100.csv` | Representative sample after retaining 100 q points. |
+| `mixed_sample_long_format.csv` | Long-format table used by symbolic regression. |
+| `SASBDB_data/globular_40.csv` | Updated globular-protein SASBDB metadata table. |
+| `SASBDB_data/high_confidence_complex_assemblie_100.csv` | High-confidence complex-assembly metadata table. |
+| `SASBDB_data/high_confidence_disordered_flexible_100.csv` | High-confidence disordered/flexible metadata table. |
+| `SASBDB_data/curves/*.csv` | 240 SASBDB experimental SAXS curve files matched by SASBDB code. |
+
+The q columns in the simulated tables are indexed from 0 to 499 and correspond to the uniformly spaced q range `0.039–0.30 Å⁻¹` used by the supplied validation code.
 
 ## Scientific workflow
 
@@ -79,7 +100,6 @@ python run_pipeline.py preprocess
 python run_pipeline.py symbolic_regression
 python run_pipeline.py simulated_validation
 python run_pipeline.py sasbdb_test
-python run_pipeline.py simulated_validation
 ```
 
 The complete workflow runs simulated-data validation first and the SASBDB experimental-data test second:
