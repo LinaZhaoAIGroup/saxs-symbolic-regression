@@ -7,6 +7,7 @@ https://doi.org/10.5281/zenodo.24921410
 Download the published archive and extract it into this directory before running the pipeline.
 
 - `simulated_data.csv`: input table for four-cluster preprocessing.
+- `validation_data.csv`: simulated curves used by the formula-validation module.
 - `SASBDB_data/*.csv`: three SASBDB category metadata tables, including the updated `globular_40.csv` table.
 - `SASBDB_data/curves/*.csv`: curve files matched by SASBDB code.
 

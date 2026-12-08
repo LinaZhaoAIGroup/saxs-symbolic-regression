@@ -16,6 +16,7 @@ After downloading the Zenodo archive, extract its contents so that the repositor
 SAXS-Symbolic-Regression/
 └── data/
     ├── simulated_data.csv
+    ├── validation_data.csv
     ├── SASBDB_data/
     │   ├── globular_40.csv
     │   ├── high_confidence_complex_assemblie_100.csv
@@ -32,7 +33,7 @@ To download the data:
 1. Open the Zenodo DOI link above.
 2. Select the published record for this dataset.
 3. Download the archive from the **Files** section.
-4. Extract the archive into the repository root and confirm that `data/simulated_data.csv` and `data/SASBDB_data/curves/` exist.
+4. Extract the archive into the repository root and confirm that `data/simulated_data.csv`, `data/validation_data.csv`, and `data/SASBDB_data/curves/` exist.
 
 ## Scientific workflow
 

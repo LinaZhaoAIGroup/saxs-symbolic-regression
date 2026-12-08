@@ -7,6 +7,7 @@ from config.config import CATEGORY_FILES, CURVE_DIR, DATA_DIR, Q_MAX, Q_MIN
 
 def test_input_files_exist():
     assert (DATA_DIR / "simulated_data.csv").exists()
+    assert (DATA_DIR / "validation_data.csv").exists()
     for filename in CATEGORY_FILES.values():
         assert (DATA_DIR / "SASBDB_data" / filename).exists()
     assert CURVE_DIR.exists()

@@ -12,6 +12,7 @@ VALIDATION_RESULTS_DIR = RESULTS_DIR / "validation"
 SIMULATED_VALIDATION_RESULTS_DIR = VALIDATION_RESULTS_DIR / "simulated_formula_plots"
 
 SIMULATED_DATA = DATA_DIR / "simulated_data.csv"
+SIMULATED_VALIDATION_DATA = DATA_DIR / "validation_data.csv"
 CLUSTERED_DATA = PREPROCESSING_RESULTS_DIR / "cluster=4_protein_clustered_data.csv"
 REPRESENTATIVE_DATA = PREPROCESSING_RESULTS_DIR / "representative_mixed_sample.csv"
 Q100_DATA = PREPROCESSING_RESULTS_DIR / "representative_mixed_sample_Q100.csv"

@@ -19,7 +19,7 @@ from scipy.stats import linregress
 from sklearn.metrics import mean_absolute_error, mean_squared_error
 
 from config.config import (
-    SIMULATED_DATA,
+    SIMULATED_VALIDATION_DATA,
     SIMULATED_VALIDATION_RESULTS_DIR,
 )
 
@@ -137,7 +137,7 @@ def save_metric_distribution(values, metric_name, output_path, title):
 
 
 def run_simulated_validation(
-    input_path=SIMULATED_DATA,
+    input_path=SIMULATED_VALIDATION_DATA,
     output_root=SIMULATED_VALIDATION_RESULTS_DIR,
 ):
     """Evaluate both supplied formulas and save summaries under results/validation."""

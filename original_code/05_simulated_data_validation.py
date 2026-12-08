@@ -12,7 +12,7 @@ plt.rcParams['font.sans-serif'] = ['SimHei', 'DejaVu Sans', 'Microsoft YaHei']
 plt.rcParams['axes.unicode_minus'] = False
 
 
-data = pd.read_csv('simulated_data.csv')
+data = pd.read_csv('validation_data.csv')
 
 # 生成均匀 Q 值 & 重命名后续列
 Q_values = np.linspace(0.039, 0.3, 500)
